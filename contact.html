@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — BrikShare</title>
+<meta name="description" content="Get in touch with BrikShare — ask a question, suggest a library partner, or say hello.">
+<link rel="icon" href="assets/svg/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <img class="brick-icon" src="assets/img/logo-icon.png" alt="">
+      <span class="wordmark"><span class="wm-brik">BRIK</span><span class="wm-share">SHARE</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="locations.html">Our Sites</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li class="nav-cta"><a href="donate.html" class="btn btn-primary">Donate</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom: 24px;">
+    <div class="container" style="display:block; max-width: 760px;">
+      <span class="hero-eyebrow">Say hello</span>
+      <h1>Get in touch</h1>
+      <p>Questions, library partnership ideas, or just want to say hi — we'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="bg-white" style="padding-top:0;">
+    <div class="container" style="display:grid; grid-template-columns: 1fr 1fr; gap: 48px;">
+      <div class="card" style="padding: 40px;">
+        <!-- Netlify Forms: no backend needed once deployed on Netlify. See README for setup notes. -->
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="form-grid">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="visually-hidden"><label>Don't fill this out: <input name="bot-field"></label></p>
+
+          <div>
+            <label class="field-label" for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div>
+            <label class="field-label" for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div>
+            <label class="field-label" for="topic">What's this about?</label>
+            <select id="topic" name="topic">
+              <option>General question</option>
+              <option>Library partnership</option>
+              <option>Donation</option>
+              <option>Press / media</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+
+      <div>
+        <h3>Other ways to reach us</h3>
+        <p><strong>Email</strong><br><a href="mailto:brikshare@gmail.com">brikshare@gmail.com</a></p>
+        <p><strong>Instagram</strong><br><a href="https://instagram.com/brik_share" target="_blank" rel="noopener">@brik_share</a></p>
+        <p><strong>Based at</strong><br>Saint Paul Academy and Summit School, Saint Paul, MN — via the Community Organization Club</p>
+        <img class="photo-frame" src="assets/img/hero-lego-bricks.jpg" alt="A child's hands assembling colorful LEGO bricks" style="margin-top:24px;" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="brick-icon footer-icon" src="assets/img/logo-icon-white.png" alt="">
+          <span class="wordmark"><span class="wm-brik">BRIK</span><span class="wm-share">SHARE</span></span>
+        </div>
+        <p style="color: rgba(255,255,255,0.75);">Building equitable access to educational toys, brick by brick. A student-led initiative based in Saint Paul, Minnesota.</p>
+        <div class="social-icons">
+          <a href="https://instagram.com/brik_share" aria-label="BrikShare on Instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="#fff"/></svg>
+          </a>
+          <a href="mailto:brikshare@gmail.com" aria-label="Email BrikShare">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#fff" stroke-width="1.8"/><path d="M3 7l9 6 9-6" stroke="#fff" stroke-width="1.8"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="locations.html">Our Sites</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:brikshare@gmail.com">brikshare@gmail.com</a></li>
+          <li><a href="https://instagram.com/brik_share" target="_blank" rel="noopener">@brik_share</a></li>
+          <li>Saint Paul Academy &amp; Summit School</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 BrikShare. A student-run initiative.</span>
+      <span>Made with bricks in Saint Paul, MN.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
