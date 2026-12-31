@@ -53,7 +53,6 @@ const cycleCaption = document.getElementById('cycle-caption');
 if (cyclePhoto && cycleCaption) {
   const sites = [
     { src: 'assets/img/lib-arlington-hills.jpg', alt: 'Arlington Hills Public Library building exterior', name: 'Arlington Hills Public Library' },
-    { src: 'assets/img/lib-pierre-bottineau.jpg', alt: 'Pierre Bottineau Public Library building exterior', name: 'Pierre Bottineau Public Library' },
     { src: 'assets/img/lib-merriam-park.jpg', alt: 'Merriam Park Public Library building exterior', name: 'Merriam Park Public Library' },
     { src: 'assets/img/lib-nokomis.jpg', alt: 'Nokomis Library building exterior', name: 'Nokomis Library' },
   ];
